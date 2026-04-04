@@ -5,21 +5,21 @@
 class Graveyard < Formula
   desc "Find dead code across Python, JS/TS, Go, and Rust with git-aware confidence scoring."
   homepage "https://github.com/Meru143/graveyard"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_darwin_amd64.tar.gz"
-      sha256 "ad5e90ae813880f8e04e4bce3357fd60fa5bceed48e2856faf967c04f923fbed"
+      url "https://github.com/Meru143/graveyard/releases/download/v0.1.1/graveyard_0.1.1_darwin_amd64.tar.gz"
+      sha256 "45fa86a49559daa4e79448645681233dea8ff8b2af8194e97e3e897eef1a9c11"
 
       define_method(:install) do
         bin.install "graveyard"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1c81a7f32c21b7cec1fd32347021d2f062321024c489603ab3357b2f0b2d0744"
+      url "https://github.com/Meru143/graveyard/releases/download/v0.1.1/graveyard_0.1.1_darwin_arm64.tar.gz"
+      sha256 "43fef55a73171df45832384080100e412c3053eae4c04f1f1e6f15050cd1be35"
 
       define_method(:install) do
         bin.install "graveyard"
@@ -29,15 +29,15 @@ class Graveyard < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_linux_amd64.tar.gz"
-      sha256 "a5d0d7246d6be4d10949d020482d978aea75bb3c6c2d76cdf99070ebbf5fccc4"
+      url "https://github.com/Meru143/graveyard/releases/download/v0.1.1/graveyard_0.1.1_linux_amd64.tar.gz"
+      sha256 "8b5f4909bbe3f88771e59b058acc1007956be3ab3f72715d66ed9a44a0ff6a0a"
       define_method(:install) do
         bin.install "graveyard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_linux_arm64.tar.gz"
-      sha256 "a9330edffac046aac9ee31e2ec9942f93246a0c67567534aea95164c981e1150"
+      url "https://github.com/Meru143/graveyard/releases/download/v0.1.1/graveyard_0.1.1_linux_arm64.tar.gz"
+      sha256 "e71772e84db1f7f93eb347a5896b713037993718b43de69903bf4ce821f6e4ac"
       define_method(:install) do
         bin.install "graveyard"
       end
