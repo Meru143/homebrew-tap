@@ -11,7 +11,7 @@ class Graveyard < Formula
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_darwin_amd64.tar.gz"
-      sha256 "5fe23593be22ea308e1879c7f2b0efc75f64fba74b41af159d73879b511a3f19"
+      sha256 "ad5e90ae813880f8e04e4bce3357fd60fa5bceed48e2856faf967c04f923fbed"
 
       define_method(:install) do
         bin.install "graveyard"
@@ -19,7 +19,7 @@ class Graveyard < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_darwin_arm64.tar.gz"
-      sha256 "f08af9a0a1f779a72459c1771d8eb437b60c6941c7b0e18e29feb1fb40ff17a7"
+      sha256 "1c81a7f32c21b7cec1fd32347021d2f062321024c489603ab3357b2f0b2d0744"
 
       define_method(:install) do
         bin.install "graveyard"
@@ -30,14 +30,14 @@ class Graveyard < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_linux_amd64.tar.gz"
-      sha256 "bdc7b88b4c7b499536d78f5e62cbfc4c83ef62a5b0f897acd83c62806cb3a880"
+      sha256 "a5d0d7246d6be4d10949d020482d978aea75bb3c6c2d76cdf99070ebbf5fccc4"
       define_method(:install) do
         bin.install "graveyard"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/Meru143/graveyard/releases/download/v0.1.0/graveyard_0.1.0_linux_arm64.tar.gz"
-      sha256 "f73003a27d984080e71a942cd2be89cea456c43fb0f34df523e5faae70ec8c7e"
+      sha256 "a9330edffac046aac9ee31e2ec9942f93246a0c67567534aea95164c981e1150"
       define_method(:install) do
         bin.install "graveyard"
       end
